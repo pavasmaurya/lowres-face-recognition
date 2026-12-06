@@ -1,0 +1,2 @@
+Add the RetinaFace-R50.pth here. 
+wget https://public-vigen-video.oss-cn-shanghai.aliyuncs.com/robin/models/RetinaFace-R50.pth
